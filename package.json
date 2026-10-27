@@ -1,0 +1,34 @@
+{
+  "name": "namste-react",
+  "version": "1.0.0",
+  "description": "This is the namste react by akshy saini",
+  "homepage": "https://github.com/Ravinamohite07/namaste-react#readme",
+  "bugs": {
+    "url": "https://github.com/Ravinamohite07/namaste-react/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ravinamohite07/namaste-react.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel index.html",
+    "build":"parcel index.html",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "browserslist": [
+    "last 2 Chrome versions",
+    "last 2 Firefox versions",
+    "last 2 Safari versions"
+  ]
+}
+
